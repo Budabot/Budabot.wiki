@@ -6,7 +6,7 @@
   1. Tag this release (1.0_RC9)
   1. Create the archive
       1. Make sure you have pulled down the lastest version of master and then make a copy
-      1. Remove the .git folder
+      1. Remove the .git folder and .gitignore file
       1. Remove DEV_MODULE and GIT_MODULE from /modules
       1. Remove from lib-folder composer-files, patch-file(s) and !PhingTasks subfolder
       1. Remove from docs-folder everything else except txt-files
