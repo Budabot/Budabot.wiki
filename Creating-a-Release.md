@@ -10,7 +10,7 @@
       1. Remove DEV_MODULE and GIT_MODULE from /modules
       1. Remove from lib-folder composer-files, patch-file(s) and !PhingTasks subfolder
       1. Remove from docs-folder everything else except txt-files
-      1. Remove build.xml
+      1. Remove ci.xml and build.xml
       1. Rename budabot folder to `"Budabot<version>"` if it's not already (eg: "Budabot1.0_RC9", "Budabot2.0_GA", etc)
       1. Zip the folder into a zip file called `"Budabot<version>"` (eg: "Budabot1.0_RC9.zip", "Budabot2.0_GA", etc)
   1. Go into Github releases and edit the tag you created. Upload the zip file and paste in the release notes
