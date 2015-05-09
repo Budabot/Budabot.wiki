@@ -1,4 +1,4 @@
-#summary How to compile Runkit extension for PHP
+#How to compile Runkit extension for PHP
 
 = Compiling for Linux (CentOS 5.x) =
 
