@@ -34,24 +34,6 @@ Where $input is the string containing Budabot markup tags.  There are the tags t
 <symbol>" => $chatBot->settings["symbol"])
 }}}
 
-== Fancy headers ==
-By convention, most blobs will use the format {{{<header> :::::: $title :::::: <end>}}} for the top line of the blob.  However, the text class allows you to create a fancy header that will 'fade' the color in and out.  Format:
-
-{{{
-$header = Text::make_header($title, $links);
-}}}
-
-Where {{{$title}}} will be the text to display and {{{$links}}} is an optional param that lets you specify which links, if any, you want to appear next to the header.  If you want to leave the default links, just leave the {{{$links}}} parameter off.  If you don't want any links, pass in {{{none}}} for the {{{$links}}} parameter.  For custom links, make {{{$links}}} an array where the key will be the name of the link, and the value will be the chatcmd to execute when it's clicked on.
-
-Example:
-
-{{{
-$header = Text::make_header("Budabot Help", "none");
-$content = "This is the help file for Budabot";
-$blob = Text::make_blob("Help for Budabot", $header . "\n" . $content);
-$chatBot->send($blob, 'guild');
-}}}
-
 == Images ==
 Any image in the AO database can be displayed within a blob.  This is the format for the call:
 
