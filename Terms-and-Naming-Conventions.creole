@@ -1,5 +1,3 @@
-= Terms and Naming Conventions =
-
 Since there are often several terms that mean the same thing for many ideas related to Budabot and Anarchy Online in general, this page attempts to declare which term will be used in the Budabot interface, documentation, and forums to identify a given idea.
 
 List of terms
