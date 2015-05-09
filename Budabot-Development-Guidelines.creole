@@ -1,13 +1,11 @@
-= Guidelines that should be followed when developing modules and commands for Budabot for public use. =
+= Introduction =
 
-== Introduction ==
-
-Because Budabot is used by many different people and organizations, and for many different purposes, it is important that the interface remains consistent.  This is important because familiarity will reduce frustration on new bots.  In addition, it improves the aesthetics.
+Because Budabot is used by many different people and organizations, and for many different purposes, it is important that the interface remains consistent.  This is important because familiarity will reduce frustration on new bots.  In addition, it improves the aesthetics.  The following guidelines should be followed when developing modules and commands for Budabot for public use.
 
 
-== Guidelines ==
+= Guidelines =
 
-=== Default Command Aliases ===
+== Default Command Aliases ==
 Command aliases are a way to give additional command names to a particular command.  Bot administrators are able to manage these aliases with the !alias command.  However, module developers are also able to add alias using the CommandAliasManager:
 
 {{{$this->commandAlias->register($this->moduleName, "command", "alias");}}}
@@ -21,7 +19,7 @@ Where "command" is the original command name and "alias" is the command alias.
 
 When writing the help file or when making reference to the command on the forums, the original command name, and not the command alias, should be used.
 
-=== Colors ===
+== Colors ==
 Colors provide a way to enrich the user interface and highlight important parts of the bot output.  Budabot provides short cut tags for many of the colors which can be seen here: https://github.com/Budabot/Budabot/blob/master/core/Text.class.php#L189-L212
 
 **In general, colors should not be used.**  Color and beauty are in the eye of the beholder and what looks good to one person may not look good to another.  Instead, we provide some simple tags that let you mark up your output semantically.  They are:
