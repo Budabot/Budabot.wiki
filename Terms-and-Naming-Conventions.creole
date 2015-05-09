@@ -1,10 +1,8 @@
-= List of definitions and names for terms used in Budabot =
-
-== Terms and Naming Conventions ==
+= Terms and Naming Conventions =
 
 Since there are often several terms that mean the same thing for many ideas related to Budabot and Anarchy Online in general, this page attempts to declare which term will be used in the Budabot interface, documentation, and forums to identify a given idea.
 
-== List of terms ==
+List of terms
   * **access level** - admin level, privilege, 
   * **blob** - info window, popup window, text window
   * **character** - player, user
