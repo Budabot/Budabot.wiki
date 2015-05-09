@@ -1,5 +1,3 @@
-# How to create a release version of Budabot
-
   1. Open "/core/BotRunner.php" and update $version (ex: $version = "3.2_RC1")
   1. Update "/docs/releasenotes.txt"
   1. Commit these changes
