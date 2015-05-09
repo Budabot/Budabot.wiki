@@ -3,7 +3,7 @@
 The text class allows you to format a message, create a fancy header, create an image tag, and create links.  There are 4 types of links you can create in Anarchy Online: blob links, chatcmd links, user links, and item links.
 
 == Format message ==
-Typically, you won't need this functionality as it is called automatically when you send a message with {{{$chatBot->send()}}}.  However, in some cases you may need it.  This how
+Typically, you won't need this functionality as it is called automatically when you send a message with {{{$chatBot->send()}}}.  However, in some cases you may need it.  This is how:
 
 {{{
 $msg = Text::format_message($input);
