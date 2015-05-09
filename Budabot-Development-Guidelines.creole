@@ -14,7 +14,7 @@ Command aliases are a way to give additional command names to a particular comma
 
 Where "command" is the original command name and "alias" is the command alias.
 
-*In general, command aliases should not be specified by module developers.*  Good command aliases are hard to choose and what is obvious to one person may not be obvious to another.  However, there are certain circumstances when it is appropriate:
+**In general, command aliases should not be specified by module developers.**  Good command aliases are hard to choose and what is obvious to one person may not be obvious to another.  However, there are certain circumstances when it is appropriate:
   * when an equivalent command exists on another bot with a different name
   * when a command name has been changed but the old name is still commonly used
   * when slight variations of the command are common (ex: !timer and !timers)
