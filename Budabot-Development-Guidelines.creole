@@ -24,7 +24,7 @@ When writing the help file or when making reference to the command on the forums
 === Colors ===
 Colors provide a way to enrich the user interface and highlight important parts of the bot output.  Budabot provides short cut tags for many of the colors which can be seen here: [https://github.com/Budabot/Budabot/blob/master/core/Text.class.php#L189-L212]
 
-*In general, colors should not be used.*  Color and beauty are in the eye of the beholder and what looks good to one person may not look good to another.  Instead, we provide some simple tags that let you mark up your output semantically.  They are:
+**In general, colors should not be used.**  Color and beauty are in the eye of the beholder and what looks good to one person may not look good to another.  Instead, we provide some simple tags that let you mark up your output semantically.  They are:
   * `<header>`
   * `<header2>`
   * `<highlight>`
