@@ -1,6 +1,7 @@
   1. Open "/core/BotRunner.php" and update $version (ex: $version = "3.2_RC1")
   1. Update "/docs/releasenotes.txt"
   1. Check "upgrade.php" and update as necessary.  If the last release was a GA release, remove the upgrade scripts relating to that release.
+    1. Updated 'minRequiredVersion' if necessary (typically required for the first RC release).
   1. Commit these changes
   1. Tag this release (1.0_RC9)
   1. Create the archive
