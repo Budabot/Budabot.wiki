@@ -10,7 +10,7 @@
       1. Remove DEV_MODULE and GIT_MODULE from /modules
       1. Remove ci.xml and build.xml
       1. Rename budabot folder to `"Budabot<version>"` if it's not already (eg: "Budabot1.0_RC9", "Budabot2.0_GA", etc)
-      1. Zip the folder into a zip file called `"Budabot<version>"` (eg: "Budabot1.0_RC9.zip", "Budabot2.0_GA", etc)
+      1. Zip the folder into a zip file called `"Budabot<version>"` (eg: "Budabot1.0_RC9.zip", "Budabot2.0_GA.zip", etc)
   1. Go into Github releases and edit the tag you created. Upload the zip file.
   1. Make a post on budabot.com notifying people of the releasing, listing the fixes and changes, and listing any known issues that still need to be addressed and cross link to Release.
 
