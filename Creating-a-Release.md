@@ -8,7 +8,6 @@
       1. Make sure you have pulled down the lastest version of master and then make a copy
       1. Remove the .git folder and .gitignore file
       1. Remove DEV_MODULE and GIT_MODULE from /modules
-      1. Remove ci.xml and build.xml
       1. Rename budabot folder to `"Budabot<version>"` if it's not already (eg: "Budabot1.0_RC9", "Budabot2.0_GA", etc)
       1. Zip the folder into a zip file called `"Budabot<version>"` (eg: "Budabot1.0_RC9.zip", "Budabot2.0_GA.zip", etc)
   1. Go into Github releases and edit the tag you created. Upload the zip file.
